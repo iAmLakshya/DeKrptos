@@ -1,0 +1,1 @@
+jQuery(document).ready(function($){setInterval(authorizationCheck,1000);function authorizationCheck(){$.get(site_url+'controllers/checkAuth.php',function(response){console.log("Checking Authorization");if ($.trim(response)==='true') {$('#account_auth').slideUp(2000);/*console.log('200 OK!!');*/}else{$('#account_auth').slideDown(2000);console.log(response);	}});}});

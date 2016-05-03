@@ -1,0 +1,1 @@
+jQuery(document).ready(function($){$("#loading").show(1).delay(2000).slideUp(5000);setInterval(leaders_loader,1000);function remove_old(){$(".leaders").remove();}function leaders_loader(){$.get(site_url+'controllers/init_leaderboard.php',function(response){remove_old();$("#leaderboard_body").append(response);console.log("Updating table");});}});

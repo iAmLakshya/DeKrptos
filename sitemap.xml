@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<url>
+  <loc>http://www.DeKrptos.com/</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/index</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/about</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/contribute</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/how-to-play.php</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/rules</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/hints</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/leaderboard</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/login</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/signup</loc>
+</url>
+<url>
+  <loc>http://www.DeKrptos.com/privacy</loc>
+</url>
+</urlset>
